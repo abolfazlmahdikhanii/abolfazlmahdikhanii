@@ -25,9 +25,6 @@
 <table>
 <tr>
 <td width="62%" valign="top">
-
-- 🔭 Currently building **Maliyar** — a Persian RTL finance manager with a Gemini-powered AI assistant
-- 💼 Freelance front-end shipped: **sodhesab.ir** · **academybasketball.ir** · **netchin.ir**
 - 🚀 Designed, built and deployed **five full-stack apps** end-to-end — UI, API routes, data models, auth, deployment
 - 🧠 Focused on data fetching & caching (TanStack Query / SWR) and secure auth flows (JWT, OAuth, HTTP-only cookies)
 - 💬 Ask me about **React, Next.js and Tailwind CSS**
